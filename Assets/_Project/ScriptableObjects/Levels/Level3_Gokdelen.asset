@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e39e3935218f1744802edbe55b8cdda, type: 3}
+  m_Name: Level3_Gokdelen
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  number: 3
+  title: "G\xF6kdelen ve k\xF6\u015Fe camlar\u0131"
+  description: "G\xF6kdelen k\xFCmesinde camlar k\xF6\u015Felerde birle\u015Fiyor. Kar\u015F\u0131dan bak\u0131nca binan\u0131n i\xE7inden ge\xE7ilebilir gibi g\xF6r\xFCn\xFCyor."
+  lesson: "K\xF6\u015Fe camlar\u0131 ve kar\u015F\u0131l\u0131kl\u0131 camlar 'ge\xE7it' yan\u0131lsamas\u0131 yarat\u0131r: ku\u015F cam\u0131n ard\u0131ndaki g\xF6ky\xFCz\xFCne u\xE7ar."
+  playerStart: {x: 140, y: 40, z: 140}
+  playerYaw: 225
+  goalPosition: {x: 60, y: 30, z: 60}
+  goalRadius: 9
+  tutorialHints: []
+  hours:
+  - 11
+  budget: 10
+  architectFocus: {x: 98, y: 30, z: 98}
+  architectDistance: 110
+  architectYaw: 45
+  birdCount: 36
+  simulationSeed: 1051
+  startZoneCenter: {x: 137, y: 30, z: 100}
+  startZoneSize: {x: 8, y: 40, z: 60}
+  targetZoneCenter: {x: 58, y: 30, z: 100}
+  targetZoneSize: {x: 8, y: 40, z: 60}
+  facts:
+  - "K\xF6\u015Feden k\xF6\u015Feye uzanan saydam camlar arkadaki g\xF6ky\xFCz\xFCn\xFC g\xF6sterir; ku\u015F orada a\xE7\u0131k bir ge\xE7it g\xF6r\xFCr."
+  - "New York (2019) ve Toronto gibi \u015Fehirler yeni binalarda ku\u015F dostu cam kullan\u0131m\u0131n\u0131 zorunlu tuttu."
+  - "UV yans\u0131tan \xE7\u0131kartmalar insana soluk g\xF6r\xFCn\xFCr, ku\u015Flar ise mor\xF6tesi \u0131\u015F\u0131\u011F\u0131 g\xF6rd\xFC\u011F\xFC i\xE7in onlar\u0131 fark eder."

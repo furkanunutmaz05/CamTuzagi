@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e39e3935218f1744802edbe55b8cdda, type: 3}
+  m_Name: Level2_SabahAksam
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  number: 2
+  title: "Sabah ve ak\u015Fam"
+  description: "Do\u011Fu yakas\u0131ndaki g\xF6kdelenler sabah do\u011Fudan, ak\u015Fam bat\u0131dan g\xFCne\u015F al\u0131yor. Sim\xFClasyon sabah 08:00 ve ak\u015Fam 18:00'de ko\u015Fulur."
+  lesson: "Yans\u0131ma g\xFCne\u015F a\xE7\u0131s\u0131yla de\u011Fi\u015Fir: sabah riskli olan cephe ak\u015Fam g\xFCvenli olabilir. Risk haritas\u0131n\u0131 (R) iki saat i\xE7in d\xFC\u015F\xFCn."
+  playerStart: {x: 180, y: 20, z: 60}
+  playerYaw: 60
+  goalPosition: {x: 250, y: 20, z: 97}
+  goalRadius: 9
+  tutorialHints: []
+  hours:
+  - 8
+  - 18
+  budget: 9
+  architectFocus: {x: 210, y: 25, z: 97}
+  architectDistance: 90
+  architectYaw: 90
+  birdCount: 36
+  simulationSeed: 1034
+  startZoneCenter: {x: 180, y: 14, z: 97}
+  startZoneSize: {x: 8, y: 16, z: 60}
+  targetZoneCenter: {x: 250, y: 14, z: 97}
+  targetZoneSize: {x: 15, y: 16, z: 60}
+  facts:
+  - "Cam\u0131n yans\u0131tt\u0131\u011F\u0131 \u0131\u015F\u0131k bak\u0131\u015F a\xE7\u0131s\u0131yla artar (Fresnel etkisi): yat\u0131k a\xE7\u0131dan bak\u0131nca cam aynaya d\xF6n\xFC\u015F\xFCr."
+  - "G\xFCne\u015Fe d\xF6n\xFCk cephe parlak g\xF6ky\xFCz\xFCn\xFC ve bulutlar\u0131 yans\u0131t\u0131r; ku\u015F oray\u0131 a\xE7\u0131k hava san\u0131r."
+  - "Ku\u015Flar en \xE7ok sabah erken saatlerde, beslenirken ve g\xF6\xE7 s\u0131ras\u0131nda hareketlidir."

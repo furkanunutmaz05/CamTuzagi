@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82b2c327445046f42b52350033f021cd, type: 3}
+  m_Name: Mit_UVCikartma
+  m_EditorClassIdentifier: Assembly-CSharp::MitigationData
+  displayName: "UV \xE7\u0131kartma"
+  description: "\u0130nsan g\xF6z\xFCne soluk, UV g\xF6ren ku\u015Flara belirgin desen."
+  cost: 2
+  protection: 0.6
+  kind: 0
+  pattern: 0
+  spacing: 0.1
+  patternSize: 0.3
+  color: {r: 0.85, g: 0.9, b: 0.95, a: 1}
+  uvOnly: 1

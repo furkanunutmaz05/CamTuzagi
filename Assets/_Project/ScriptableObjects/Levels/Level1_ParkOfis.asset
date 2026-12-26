@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e39e3935218f1744802edbe55b8cdda, type: 3}
+  m_Name: Level1_ParkOfis
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  number: 1
+  title: "Park kenar\u0131ndaki ofis"
+  description: "Park\u0131n do\u011Fusundaki ofislerin b\xFCy\xFCk camlar\u0131 a\u011Fa\xE7lar\u0131 yans\u0131t\u0131yor. Ku\u015Flar g\xFCneydeki yoldan kuzeydeki yola, ofis blo\u011Funun aras\u0131ndan ge\xE7meye \xE7al\u0131\u015F\u0131yor."
+  lesson: "A\u011Fa\xE7 yans\u0131mas\u0131 tuza\u011F\u0131: camda yans\u0131yan a\u011Fa\xE7 ku\u015Fa ger\xE7ek bir s\u0131\u011F\u0131nak gibi g\xF6r\xFCn\xFCr."
+  playerStart: {x: 15, y: 12, z: 45}
+  playerYaw: 100
+  goalPosition: {x: 135, y: 15, z: 30}
+  goalRadius: 8
+  tutorialHints: []
+  hours:
+  - 13
+  budget: 8
+  architectFocus: {x: 97, y: 18, z: 30}
+  architectDistance: 80
+  architectYaw: 0
+  birdCount: 30
+  simulationSeed: 1017
+  startZoneCenter: {x: 97, y: 12, z: -3}
+  startZoneSize: {x: 50, y: 12, z: 6}
+  targetZoneCenter: {x: 97, y: 14, z: 60}
+  targetZoneSize: {x: 50, y: 6, z: 8}
+  facts:
+  - "Avrupa ve Kuzey Amerika'da her y\u0131l y\xFCz milyonlarca ku\u015Fun cama \xE7arparak \xF6ld\xFC\u011F\xFC tahmin ediliyor."
+  - "Cam\u0131n \xF6n\xFCndeki a\u011Fa\xE7lar yans\u0131d\u0131\u011F\u0131nda ku\u015F i\xE7in cephe bir 'orman' gibi g\xF6r\xFCn\xFCr. \xC7arpmalar\u0131n \xE7o\u011Fu a\u011Fa\xE7 hizas\u0131nda, al\xE7ak katlarda olur."
+  - "Desen aral\u0131klar\u0131 s\u0131k olmal\u0131 (yakla\u015F\u0131k 5 cm). Tek bir y\u0131rt\u0131c\u0131 ku\u015F \xE7\u0131kartmas\u0131 yetmez."

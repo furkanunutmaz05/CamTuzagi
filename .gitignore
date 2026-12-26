@@ -1,0 +1,59 @@
+# Unity'nin ürettiği klasörler
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Asset Store araçları
+/[Aa]ssets/AssetStoreTools*
+
+# Gradle / Android
+.gradle/
+
+# IDE tarafından üretilen dosyalar
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity'nin çalışma anında ürettiği meta dosyaları
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Crash raporları
+sysinfo.txt
+crashlytics-build.properties
+
+# Derleme çıktıları
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Gemini API anahtarı (depoya girmesin)
+gemini_api_key.txt
